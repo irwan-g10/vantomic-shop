@@ -1,10 +1,13 @@
-import { createInertiaApp } from '@inertiajs/react';
+import "slick-carousel/slick/slick.css";
+import "slick-carousel/slick/slick-theme.css";
 
-const appName = import.meta.env.VITE_APP_NAME || 'Laravel';
+import { createInertiaApp } from "@inertiajs/react";
+
+const appName = import.meta.env.VITE_APP_NAME || "Laravel";
 
 void createInertiaApp({
-    title: (title) => (title ? `${title} - ${appName}` : appName),
-    progress: {
-        color: '#4B5563',
-    },
+  title: (title) => (title ? `${title} - ${appName}` : appName),
+  progress: {
+    color: "#4B5563",
+  },
 });
